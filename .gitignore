@@ -1,0 +1,22 @@
+# Entorno virtual
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sensibles (IMPORTANTE)
+.env
+
+# Logs y Temporales
+*.log
+*.png
+*.html
+*.json
+scripts/direct_*.json
+scripts/caliente_*.json
+
+# IDEs
+.vscode/
+.idea/
